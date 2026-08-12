@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About — Brew Bound</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,600;0,700;1,600&family=Work+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loadScreen">
+  <div class="load-cup">
+    <div class="load-steam"></div>
+    <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2">
+      <path d="M8 16 H28 V26 A10 10 0 0 1 8 26 Z"/>
+      <path d="M28 18 H32 A4 4 0 0 1 32 26 H28"/>
+    </svg>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo">
+      <svg class="mark" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2">
+        <path d="M8 16 H28 V26 A10 10 0 0 1 8 26 Z"/>
+        <path d="M28 18 H32 A4 4 0 0 1 32 26 H28"/>
+        <path d="M13 10 C13 7 16 7 16 10" stroke-linecap="round"/>
+        <path d="M19 10 C19 7 22 7 22 10" stroke-linecap="round"/>
+      </svg>
+      Brew Bound
+    </a>
+    <nav class="nav-links">
+      <a href="about.html" style="color:var(--gold-bright);">About</a>
+      <a href="menu.html">Menu</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="loyalty.html">Loyalty</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="index.html#visit">Visit</a>
+    </nav>
+    <a href="index.html#visit" class="btn">Find us</a>
+    <a href="order.html" class="cart-toggle" aria-label="View your order">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+      <span class="cart-count" data-empty="true">0</span>
+    </a>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark mode">
+      <svg class="moon" viewBox="0 0 24 24" fill="currentColor"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+    </button>
+  </div>
+</header>
+
+<section class="section" style="padding-bottom:50px;">
+  <div class="container">
+    <div class="eyebrow reveal">Our story</div>
+    <h1 class="reveal" style="font-family:var(--font-display); font-size:clamp(2.2rem,4.4vw,3.4rem); max-width:640px;">We started Brew Bound because the good beans never made it past the export container.</h1>
+    <p class="reveal" style="color:var(--cream-dim); max-width:520px; margin-top:18px; font-size:1.05rem;">Most of the coffee grown well doesn't stay in the country that grew it. Brew Bound began in 2019 as an attempt to buy small, direct-trade lots and roast them close enough to home that the origin still meant something by the time it reached your cup.</p>
+  </div>
+</section>
+
+<section class="section raised">
+  <div class="container">
+    <div class="journey-step reveal">
+      <div class="journey-photo">
+        <img src="https://images.pexels.com/photos/2467287/pexels-photo-2467287.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Brew Bound roastery counter interior">
+      </div>
+      <div class="journey-copy">
+        <span class="journey-index">Since 2019</span>
+        <h3>A roaster, a counter, and four suppliers we trust</h3>
+        <p>We started with a 5kg sample roaster in a rented corner of a bigger kitchen. Six years on, the roaster is bigger, but the list of farms we buy from is still short on purpose — long enough to keep things interesting, short enough that we've actually visited each one.</p>
+      </div>
+    </div>
+
+    <div class="journey-step reveal">
+      <div class="journey-photo">
+        <img src="https://images.pexels.com/photos/29120540/pexels-photo-29120540.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Barista working at the Brew Bound counter">
+      </div>
+      <div class="journey-copy">
+        <span class="journey-index">The counter</span>
+        <h3>Every barista cups the new batches, not just the roaster</h3>
+        <p>Before anything new goes on the menu, the whole counter team tastes it blind against the last three batches. If someone at the counter can't tell you why a coffee tastes the way it does, we haven't done our job yet.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">What we hold onto</div>
+      <h2>Three things that haven't changed since 2019</h2>
+    </div>
+    <div class="feature-grid">
+      <div class="feature reveal">
+        <span class="num">01</span>
+        <h3>Buy less, buy direct</h3>
+        <p>We'd rather pay a farm directly for four good lots than buy cheaper through a broker for forty average ones.</p>
+      </div>
+      <div class="feature reveal">
+        <span class="num">02</span>
+        <h3>Roast dates, always visible</h3>
+        <p>Every bag is stamped the day it's roasted — no bag ever sits on our shelf past three weeks.</p>
+      </div>
+      <div class="feature reveal">
+        <span class="num">03</span>
+        <h3>Say the boring part out loud</h3>
+        <p>Altitude, process, and price paid to the farm are on the bag — not just tasting notes that sound nice.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section raised">
+  <div class="container">
+    <div class="visit-band reveal">
+      <h2>Come see the roaster running — Saturdays, 10am, no appointment needed.</h2>
+      <div class="stamp">
+        <span>Since<br>2019<br>Karachi</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo">Brew Bound</div>
+        <p class="about">A small-batch roastery in Karachi, sourcing direct from four growing regions and roasting close to the counter it's poured over.</p>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <ul>
+          <li>14-C, Zamzama Lane 5</li>
+          <li>Clifton, Karachi</li>
+          <li>Open 8am – 9pm daily</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>+92 21 3567 8901</li>
+          <li>hello@brewbound.pk</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Brew Bound Roastery</span>
+      <span>Built by Saad Sheikh</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

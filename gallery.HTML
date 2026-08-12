@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery — Brew Bound</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,600;0,700;1,600&family=Work+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loadScreen">
+  <div class="load-cup">
+    <div class="load-steam"></div>
+    <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2">
+      <path d="M8 16 H28 V26 A10 10 0 0 1 8 26 Z"/>
+      <path d="M28 18 H32 A4 4 0 0 1 32 26 H28"/>
+    </svg>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo">
+      <svg class="mark" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2">
+        <path d="M8 16 H28 V26 A10 10 0 0 1 8 26 Z"/>
+        <path d="M28 18 H32 A4 4 0 0 1 32 26 H28"/>
+        <path d="M13 10 C13 7 16 7 16 10" stroke-linecap="round"/>
+        <path d="M19 10 C19 7 22 7 22 10" stroke-linecap="round"/>
+      </svg>
+      Brew Bound
+    </a>
+    <nav class="nav-links">
+      <a href="about.html">About</a>
+      <a href="menu.html">Menu</a>
+      <a href="gallery.html" style="color:var(--gold-bright);">Gallery</a>
+      <a href="loyalty.html">Loyalty</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="index.html#visit">Visit</a>
+    </nav>
+    <a href="index.html#visit" class="btn">Find us</a>
+    <a href="order.html" class="cart-toggle" aria-label="View your order">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+      <span class="cart-count" data-empty="true">0</span>
+    </a>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark mode">
+      <svg class="moon" viewBox="0 0 24 24" fill="currentColor"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+    </button>
+  </div>
+</header>
+
+<section class="section" style="padding-bottom:20px;">
+  <div class="container">
+    <div class="eyebrow reveal">A look inside</div>
+    <h1 class="reveal" style="font-family:var(--font-display); font-size:clamp(2.2rem,4vw,3rem); max-width:560px;">The counter, the roaster, and the cups in between.</h1>
+    <p class="reveal" style="color:var(--cream-dim); max-width:480px; margin-top:14px;">Click any photo to see it larger.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:30px;">
+  <div class="container">
+
+<!--
+  GALLERY PHOTOS — swap in your own the same way as the menu page:
+  change each src="..." to your own file path, e.g. src="images/counter.jpg"
+-->
+    <div class="gallery-wall">
+      <div class="gallery-item reveal"><img src="https://images.pexels.com/photos/2467287/pexels-photo-2467287.jpeg?auto=compress&cs=tinysrgb&w=700" data-full="https://images.pexels.com/photos/2467287/pexels-photo-2467287.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Coffee shop counter interior"></div>
+      <div class="gallery-item reveal"><img src="https://images.pexels.com/photos/29120540/pexels-photo-29120540.jpeg?auto=compress&cs=tinysrgb&w=700" data-full="https://images.pexels.com/photos/29120540/pexels-photo-29120540.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Barista working at the counter"></div>
+      <div class="gallery-item reveal"><img src="https://images.pexels.com/photos/30446269/pexels-photo-30446269.jpeg?auto=compress&cs=tinysrgb&w=700" data-full="https://images.pexels.com/photos/30446269/pexels-photo-30446269.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Barista pouring latte art"></div>
+      <div class="gallery-item reveal"><img src="https://images.pexels.com/photos/28742831/pexels-photo-28742831.jpeg?auto=compress&cs=tinysrgb&w=700" data-full="https://images.pexels.com/photos/28742831/pexels-photo-28742831.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Freshly roasted coffee beans"></div>
+      <div class="gallery-item reveal"><img src="https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg?auto=compress&cs=tinysrgb&w=700" data-full="https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Latte art close-up"></div>
+      <div class="gallery-item reveal"><img src="https://images.pexels.com/photos/669162/pexels-photo-669162.jpeg?auto=compress&cs=tinysrgb&w=700" data-full="https://images.pexels.com/photos/669162/pexels-photo-669162.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Roasted coffee beans close-up"></div>
+      <div class="gallery-item reveal"><img src="https://images.pexels.com/photos/16496287/pexels-photo-16496287.jpeg?auto=compress&cs=tinysrgb&w=700" data-full="https://images.pexels.com/photos/16496287/pexels-photo-16496287.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Iced coffee with milk swirl"></div>
+      <div class="gallery-item reveal"><img src="https://images.pexels.com/photos/9050518/pexels-photo-9050518.jpeg?auto=compress&cs=tinysrgb&w=700" data-full="https://images.pexels.com/photos/9050518/pexels-photo-9050518.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Espresso shot close-up"></div>
+      <div class="gallery-item reveal"><img src="https://images.pexels.com/photos/11729510/pexels-photo-11729510.jpeg?auto=compress&cs=tinysrgb&w=700" data-full="https://images.pexels.com/photos/11729510/pexels-photo-11729510.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Coffee beans in a container"></div>
+    </div>
+
+  </div>
+</section>
+
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose">✕</button>
+  <img id="lightboxImg" src="" alt="Enlarged gallery photo">
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© 2026 Brew Bound Roastery</span>
+      <span>Built by Saad Sheikh</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

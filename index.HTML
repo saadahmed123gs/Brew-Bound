@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brew Bound — Small-batch Roastery</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,600;0,700;1,600&family=Work+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loadScreen">
+  <div class="load-cup">
+    <div class="load-steam"></div>
+    <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2">
+      <path d="M8 16 H28 V26 A10 10 0 0 1 8 26 Z"/>
+      <path d="M28 18 H32 A4 4 0 0 1 32 26 H28"/>
+    </svg>
+  </div>
+</div>
+
+
+<header class="site-header">
+  <div class="container">
+    <a href="#top" class="logo">
+      <svg class="mark" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2">
+        <path d="M8 16 H28 V26 A10 10 0 0 1 8 26 Z"/>
+        <path d="M28 18 H32 A4 4 0 0 1 32 26 H28"/>
+        <path d="M13 10 C13 7 16 7 16 10" stroke-linecap="round"/>
+        <path d="M19 10 C19 7 22 7 22 10" stroke-linecap="round"/>
+      </svg>
+      Brew Bound
+    </a>
+    <nav class="nav-links">
+      <a href="about.html">About</a>
+      <a href="#origins">Origins</a>
+      <a href="menu.html">Menu</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="loyalty.html">Loyalty</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a href="#visit" class="btn">Find us</a>
+    <a href="order.html" class="cart-toggle" aria-label="View your order">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+      <span class="cart-count" data-empty="true">0</span>
+    </a>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark mode">
+      <svg class="moon" viewBox="0 0 24 24" fill="currentColor"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+    </button>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-bg">
+    <img src="https://images.pexels.com/photos/28742831/pexels-photo-28742831.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Rich roasted coffee beans texture">
+  </div>
+  <div class="steam-field">
+    <div class="wisp"></div>
+    <div class="wisp w2"></div>
+    <div class="wisp w3"></div>
+  </div>
+  <div class="container">
+    <div class="eyebrow">Small-batch roastery</div>
+    <h1>Every cup starts <em>somewhere else</em> before it starts your morning.</h1>
+    <p class="lede">Brew Bound sources green coffee direct from four growing regions and roasts it in batches small enough that the roaster still remembers your bag by name.</p>
+    <div class="hero-cta">
+      <a href="menu.html" class="btn">See the menu</a>
+      <a href="#origins" class="btn outline">Meet the origins</a>
+    </div>
+  </div>
+</section>
+
+<section class="mug-scroll" id="mugScroll">
+  <div class="mug-sticky">
+    <div class="mug-stage">
+      <div class="mug-3d" id="mug3d">
+        <div class="mug-shadow"></div>
+        <div class="mug-body">
+          <div class="mug-liquid" id="mugLiquid"></div>
+        </div>
+        <div class="mug-handle"></div>
+        <div class="pour-stream" id="pourStream"></div>
+        <div class="mug-steam" id="mugSteam">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="mug-copy">
+      <div class="mug-line" data-progress="0">
+        <span class="tag">01</span>
+        <h3>It starts empty.</h3>
+        <p>Just the cup, waiting on the counter.</p>
+      </div>
+      <div class="mug-line" data-progress="0.32">
+        <span class="tag">02</span>
+        <h3>Then the pour.</h3>
+        <p>Weighed water, timed to the second, poured in slow circles.</p>
+      </div>
+      <div class="mug-line" data-progress="0.64">
+        <span class="tag">03</span>
+        <h3>Steam rises. Yours is ready.</h3>
+        <p>Scroll on — the rest of the story is downstairs.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="origins">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Where it begins</div>
+      <h2>Four origins, one roaster</h2>
+      <p>We keep the list short on purpose — every lot is cupped before it's bought, and every bag says exactly which farm it came from.</p>
+    </div>
+
+    <div class="origin-grid">
+      <div class="origin-card reveal">
+        <div class="origin-photo">
+          <img src="https://images.pexels.com/photos/669162/pexels-photo-669162.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Ethiopian coffee beans close-up">
+        </div>
+        <div class="origin-body">
+          <div class="origin-tag">Ethiopia</div>
+          <h3>Yirgacheffe</h3>
+          <div class="origin-notes">
+            <span><strong>Process:</strong> Washed</span>
+            <span><strong>Altitude:</strong> 1,950m</span>
+            <span><strong>Notes:</strong> Jasmine, bergamot, lemon</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="origin-card reveal">
+        <div class="origin-photo">
+          <img src="https://images.pexels.com/photos/1029649/pexels-photo-1029649.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Colombian coffee beans close-up">
+        </div>
+        <div class="origin-body">
+          <div class="origin-tag">Colombia</div>
+          <h3>Huila</h3>
+          <div class="origin-notes">
+            <span><strong>Process:</strong> Honey</span>
+            <span><strong>Altitude:</strong> 1,700m</span>
+            <span><strong>Notes:</strong> Caramel, red apple, walnut</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="origin-card reveal">
+        <div class="origin-photo">
+          <img src="https://images.pexels.com/photos/942808/pexels-photo-942808.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Sumatra coffee beans close-up">
+        </div>
+        <div class="origin-body">
+          <div class="origin-tag">Indonesia</div>
+          <h3>Sumatra Mandheling</h3>
+          <div class="origin-notes">
+            <span><strong>Process:</strong> Wet-hulled</span>
+            <span><strong>Altitude:</strong> 1,300m</span>
+            <span><strong>Notes:</strong> Cedar, dark chocolate, clove</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="origin-card reveal">
+        <div class="origin-photo">
+          <img src="https://images.pexels.com/photos/11729510/pexels-photo-11729510.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Brazilian coffee beans in a container">
+        </div>
+        <div class="origin-body">
+          <div class="origin-tag">Brazil</div>
+          <h3>Cerrado</h3>
+          <div class="origin-notes">
+            <span><strong>Process:</strong> Natural</span>
+            <span><strong>Altitude:</strong> 1,100m</span>
+            <span><strong>Notes:</strong> Hazelnut, brown sugar, cocoa</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section raised" id="journey">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Bean to cup</div>
+      <h2>Four steps, none of them rushed</h2>
+    </div>
+
+    <div class="journey-step reveal">
+      <div class="journey-photo">
+        <img src="https://images.pexels.com/photos/942808/pexels-photo-942808.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Freshly harvested green coffee beans">
+      </div>
+      <div class="journey-copy">
+        <span class="journey-index">01 — Harvested</span>
+        <h3>Picked by hand, one cherry at a time</h3>
+        <p>Our partner farms hand-pick only ripe cherries, walking the same rows several times a season rather than stripping a plant in one pass.</p>
+      </div>
+    </div>
+
+    <div class="journey-step reveal">
+      <div class="journey-photo">
+        <img src="https://images.pexels.com/photos/28742831/pexels-photo-28742831.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Freshly roasted coffee beans">
+      </div>
+      <div class="journey-copy">
+        <span class="journey-index">02 — Roasted</span>
+        <h3>Small drums, twelve kilos at a time</h3>
+        <p>We roast in batches small enough to taste and adjust between drops — never the same profile run twice without a cupping in between.</p>
+      </div>
+    </div>
+
+    <div class="journey-step reveal">
+      <div class="journey-photo icon-frame">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.2">
+          <rect x="30" y="15" width="40" height="24" rx="3"/>
+          <path d="M38 39 L34 78 H66 L62 39"/>
+          <circle cx="50" cy="27" r="5"/>
+          <line x1="42" y1="55" x2="58" y2="55"/>
+          <line x1="41" y1="65" x2="59" y2="65"/>
+        </svg>
+      </div>
+      <div class="journey-copy">
+        <span class="journey-index">03 — Ground fresh</span>
+        <h3>Only after your order, never before</h3>
+        <p>Beans go into the grinder once your cup is on the counter — coffee starts losing its aroma within minutes of grinding, so we don't do it early.</p>
+      </div>
+    </div>
+
+    <div class="journey-step reveal">
+      <div class="journey-photo">
+        <img src="https://images.pexels.com/photos/30446269/pexels-photo-30446269.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Barista pouring latte art">
+      </div>
+      <div class="journey-copy">
+        <span class="journey-index">04 — Brewed &amp; poured</span>
+        <h3>Weighed water, timed pours</h3>
+        <p>Every method — espresso, pour-over, cold brew — runs on a written recipe with a scale and timer, so the cup you get today matches the one you had last week.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="section raised">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">From regulars</div>
+      <h2>What people say over the counter</h2>
+    </div>
+
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="quote">"The Sumatra pour-over changed how I think about coffee that isn't sweetened."</p>
+        <div class="who">Zara, regular since 2023</div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="quote">"First place I've been where the barista actually tells you the roast date."</p>
+        <div class="who">Hamza, weekend regular</div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="quote">"Bought a bag for home and it tasted exactly like it did in the cup here."</p>
+        <div class="who">Ayesha, take-home customer</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="visit">
+  <div class="container">
+    <div class="visit-band reveal">
+      <h2>Come sit with a cup, or take the bag home — either way, ask what's fresh off the roaster.</h2>
+      <div class="stamp">
+        <span>Roasted<br>Weekly<br>Karachi</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo">Brew Bound</div>
+        <p class="about">A small-batch roastery in Karachi, sourcing direct from four growing regions and roasting close to the counter it's poured over.</p>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <ul>
+          <li>14-C, Zamzama Lane 5</li>
+          <li>Clifton, Karachi</li>
+          <li>Open 8am – 9pm daily</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>+92 21 3567 8901</li>
+          <li>hello@brewbound.pk</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Brew Bound Roastery</span>
+      <span>Built by Saad Sheikh</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

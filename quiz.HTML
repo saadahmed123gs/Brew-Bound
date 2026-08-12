@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coffee Quiz — Brew Bound</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,600;0,700;1,600&family=Work+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loadScreen">
+  <div class="load-cup">
+    <div class="load-steam"></div>
+    <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2">
+      <path d="M8 16 H28 V26 A10 10 0 0 1 8 26 Z"/>
+      <path d="M28 18 H32 A4 4 0 0 1 32 26 H28"/>
+    </svg>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo">
+      <svg class="mark" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2">
+        <path d="M8 16 H28 V26 A10 10 0 0 1 8 26 Z"/>
+        <path d="M28 18 H32 A4 4 0 0 1 32 26 H28"/>
+        <path d="M13 10 C13 7 16 7 16 10" stroke-linecap="round"/>
+        <path d="M19 10 C19 7 22 7 22 10" stroke-linecap="round"/>
+      </svg>
+      Brew Bound
+    </a>
+    <nav class="nav-links">
+      <a href="about.html">About</a>
+      <a href="menu.html">Menu</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="loyalty.html">Loyalty</a>
+      <a href="quiz.html" style="color:var(--gold-bright);">Quiz</a>
+      <a href="index.html#visit">Visit</a>
+    </nav>
+    <a href="index.html#visit" class="btn">Find us</a>
+    <a href="order.html" class="cart-toggle" aria-label="View your order">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+      <span class="cart-count" data-empty="true">0</span>
+    </a>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark mode">
+      <svg class="moon" viewBox="0 0 24 24" fill="currentColor"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+    </button>
+  </div>
+</header>
+
+<section class="page-intro">
+  <div class="container">
+    <div class="eyebrow">Coffee quiz</div>
+    <h1>Which brew matches your mood?</h1>
+    <p class="lead">Four quick questions, one honest recommendation from the menu.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container quiz-wrap" id="quizWrap">
+    <div class="quiz-progress-dots" id="quizDots"></div>
+
+    <div class="quiz-card" id="quizCard">
+      <div class="quiz-question" id="quizQuestionText"></div>
+      <div class="quiz-options" id="quizOptions"></div>
+    </div>
+
+    <div class="quiz-card quiz-result" id="quizResult">
+      <div class="eyebrow">Your match</div>
+      <img class="result-photo" id="resultPhoto" src="" alt="">
+      <h2 id="resultName"></h2>
+      <p class="result-desc" id="resultDesc"></p>
+      <div class="quiz-result-actions">
+        <a href="order.html" id="resultOrderLink" class="btn">Order this</a>
+        <button class="btn outline" id="quizRetry">Retake quiz</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo">Brew Bound</div>
+        <p class="about">A small-batch roastery in Karachi, sourcing direct from four growing regions and roasting close to the counter it's poured over.</p>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <ul>
+          <li>14-C, Zamzama Lane 5</li>
+          <li>Clifton, Karachi</li>
+          <li>Open 8am – 9pm daily</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>+92 21 3567 8901</li>
+          <li>hello@brewbound.pk</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Brew Bound Roastery</span>
+      <span>Built by Saad Sheikh</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
